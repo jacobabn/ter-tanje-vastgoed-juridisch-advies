@@ -1,0 +1,221 @@
+{
+  "company": {
+    "name": "Ter Tanje Vastgoed & Juridisch Advies",
+    "city": "'t Haantje",
+    "website": "http://www.tertanjevastgoed.nl/",
+    "phone": "+31 (0)45 - 521 6171",
+    "email": "tertanjevastgoed@gmail.com",
+    "address": "Kouvenderstraat 240 - 6431 HK Hoensbroek",
+    "tagline": "Begeleiding bij aan- verkoop van uw Huis",
+    "openingHours": ""
+  },
+  "design": {
+    "colorScheme": "custom-brand",
+    "colorStyle": "classic/dated — Joomla-based template (a4joomla-winter3r grey theme), traditional layout with sidebar navigation, grey background (#f3f3f3), purple/blue link colors (#6666cc), serif-free typography (Arial/Helvetica), property slider carousel, functional rather than modern aesthetic",
+    "colors": {
+      "primary": "#6666cc",
+      "secondary": "#3939ac",
+      "accent": "#222233",
+      "background": "#f3f3f3",
+      "text": "#444455",
+      "onPrimary": "#ffffff",
+      "onSecondary": "#ffffff"
+    },
+    "layout": "magazine",
+    "layoutDesc": "Editorial layout, mixed column widths, featured sections, storytelling flow",
+    "typography": {
+      "id": "dm-merriweather",
+      "style": "Friendly professional",
+      "heading": "DM Sans",
+      "body": "Merriweather"
+    }
+  },
+  "seo": {
+    "titleFormat": "[Paginanaam] | Makelaar Hoensbroek & Parkstad Limburg | Ter Tanje Vastgoed",
+    "primaryKeywords": [
+      "makelaar Hoensbroek",
+      "makelaar Parkstad Limburg",
+      "makelaar Heerlen",
+      "woning verkopen Hoensbroek",
+      "huis kopen Hoensbroek",
+      "makelaar Zuid-Limburg",
+      "verkoopmakelaar Hoensbroek",
+      "aankoopmakelaar Parkstad",
+      "gratis waardebepaling Hoensbroek",
+      "hypotheekadvies Hoensbroek"
+    ],
+    "localKeywords": [
+      "makelaar Hoensbroek centrum",
+      "huis verkopen Heerlen",
+      "makelaar Brunssum",
+      "makelaar Landgraaf",
+      "vastgoed Parkstad",
+      "juridisch advies vastgoed Limburg",
+      "VVE beheer Parkstad",
+      "EPA label Hoensbroek",
+      "verhuur Hoensbroek",
+      "woning taxatie Parkstad Limburg"
+    ],
+    "contentFocus": "Aggressive local SEO through dedicated area pages with 500+ word unique content per location. RealEstateAgent and LocalBusiness JSON-LD schema on every page with complete NAP, geo-coordinates, opening hours, and service areas. Open Graph tags with custom preview images per page. Canonical URLs on all pages. Hreflang tag set to nl-NL. FAQ schema on service pages and contact page to win featured snippets for 'wat kost een makelaar in Hoensbroek' type queries. Blog/Kennis section targeting long-tail informational queries ('huis verkopen stappen', 'wat is EPA label', 'VVE rechten en plichten') to build topical authority. All images optimized with WebP format, lazy loading, and keyword-rich alt-text. Sitemap.xml and robots.txt properly configured. Page speed optimized through deferred JS loading, critical CSS inlining, and no render-blocking resources — targeting sub-1.5s LCP."
+  },
+  "pages": [
+    {
+      "path": "/",
+      "label": "Home"
+    },
+    {
+      "path": "/over-ons",
+      "label": "Over Ons"
+    },
+    {
+      "path": "/diensten",
+      "label": "Diensten"
+    },
+    {
+      "path": "/werkgebied",
+      "label": "Werkgebied"
+    },
+    {
+      "path": "/contact",
+      "label": "Contact"
+    }
+  ],
+  "buildPlan": {
+    "concept": "A warm, authoritative Limburg-rooted dual-expertise platform that positions Ter Tanje as the region's only combined vastgoed + juridisch advies specialist, using a slate-copper palette with Dutch countryside imagery and a narrative-driven 'magazine' editorial flow",
+    "heroApproach": "Split-diagonal hero: left panel features a large atmospheric photo of Parkstad Limburg rooftops with a subtle parallax scroll effect, right panel holds a slate-dark overlay with the H1 heading, tagline, and two prominent CTA buttons ('Gratis Waardebepaling' and 'Bekijk Aanbod'). A thin copper accent line divides the diagonal. Below the fold, an animated counter bar shows key stats (jaren ervaring, woningen verkocht, tevreden klanten). No video, no carousel — clean and decisive.",
+    "colorUsage": "Slate (#2D3A3A) as primary background for headers, hero overlay, and footer — conveys trust and gravitas fitting a juridisch advies firm. Warm copper (#B87333) as accent for CTAs, hover states, icon highlights, and section dividers — adds warmth to the otherwise serious tone and references the industrial heritage of Parkstad Limburg's mining history. Off-white (#FAF8F5) for content backgrounds, keeping readability high. Deep charcoal (#1A1A1A) for body text. A muted sage (#8FA88C) as tertiary for subtle background sections like testimonials or service cards, evoking the green Limburg landscape.",
+    "uniqueElements": [
+      "Dual-pillar navigation: persistent top nav splits services into 'Vastgoed' and 'Juridisch Advies' wings with distinct icon sets (house icon vs. scales icon), making the dual expertise immediately visible on every page",
+      "Interactive Parkstad region map on the homepage where users can click on Hoensbroek, Heerlen, Brunssum, Landgraaf, etc. to see local property stats and a neighborhood description — doubles as an internal linking powerhouse for local SEO",
+      "Editorial-style 'Kennis & Advies' blog section on the homepage styled like a magazine spread with copper pull-quotes, featuring articles on topics like VVE beheer, EPA labeling uitleg, and hypotheek tips — positions the firm as a thought leader while targeting long-tail keywords",
+      "Sticky 'Gratis Waardebepaling' floating bar on mobile that appears after 30% scroll depth — copper background, single-field postcode input for instant engagement",
+      "Trust ribbon below the hero showing NVM/professional affiliations, KvK number, and a Google Reviews snippet with star rating — critical for a firm that also offers juridisch advies"
+    ]
+  },
+  "images": {
+    "total": 15,
+    "photos": 10,
+    "icons": 5,
+    "files": [
+      {
+        "path": "/images/header-afbeelding-0.jpg",
+        "alt": "Header afbeelding",
+        "size": 115706,
+        "use": "hero"
+      },
+      {
+        "path": "/images/logo-1.gif",
+        "alt": "Logo",
+        "size": 2028,
+        "use": "logo"
+      },
+      {
+        "path": "/images/ons-pand-2.jpg",
+        "alt": "Ons pand",
+        "size": 5300,
+        "use": "about"
+      },
+      {
+        "path": "/images/huurwoningen-nl-3.png",
+        "alt": "Huurwoningen.nl",
+        "size": 676,
+        "use": "service"
+      },
+      {
+        "path": "/images/secure-ssl-encryption-4.png",
+        "alt": "Secure SSL Encryption",
+        "size": 4574,
+        "use": "background"
+      },
+      {
+        "path": "/images/linkedin-5.png",
+        "alt": "LinkedIn",
+        "size": 5023,
+        "use": "background"
+      },
+      {
+        "path": "/images/masa-international-6.jpg",
+        "alt": "MASA International",
+        "size": 41838,
+        "use": "service"
+      },
+      {
+        "path": "/images/ruime-woning-met-inpandige-garage-bergin-7.jpg",
+        "alt": "Ruime woning met inpandige garage/berging te Heerlen",
+        "size": 14604,
+        "use": "gallery"
+      },
+      {
+        "path": "/images/levensloopbestendig-appartement-in-hoens-8.jpg",
+        "alt": "Levensloopbestendig appartement in Hoensbroek",
+        "size": 16809,
+        "use": "gallery"
+      },
+      {
+        "path": "/images/studentenkamer-appartement-in-landgraaf-9.jpg",
+        "alt": "Studentenkamer/appartement in Landgraaf",
+        "size": 10584,
+        "use": "gallery"
+      },
+      {
+        "path": "/images/halfvrijstaande-woning-met-carport-te-ho-10.jpg",
+        "alt": "Halfvrijstaande woning met carport te Hoensbroek",
+        "size": 15081,
+        "use": "gallery"
+      },
+      {
+        "path": "/images/halfvrijstaande-woning-met-garage-te-mee-11.jpg",
+        "alt": "Halfvrijstaande woning met garage te Meerlo",
+        "size": 12843,
+        "use": "gallery"
+      },
+      {
+        "path": "/images/ruime-instapklare-halfvrijstaande-woning-12.jpg",
+        "alt": "Ruime instapklare halfvrijstaande woning te Hoensbroek",
+        "size": 14938,
+        "use": "gallery"
+      },
+      {
+        "path": "/images/halfvrijstaande-woning-met-bedrijfsruimt-13.jpg",
+        "alt": "Halfvrijstaande woning met bedrijfsruimte te Hoensbroek",
+        "size": 13123,
+        "use": "gallery"
+      },
+      {
+        "path": "/images/penthouse-brunssum-centrum-14.jpg",
+        "alt": "Penthouse Brunssum centrum",
+        "size": 18347,
+        "use": "gallery"
+      }
+    ]
+  },
+  "content": {
+    "services": [
+      "Begeleiding bij aan- verkoop van uw Huis",
+      "Basispakket",
+      "Verhuur en beheer",
+      "Hypotheek advies",
+      "Juridisch advies",
+      "EPA labeling",
+      "Beheer van VVE beleggingspanden",
+      "Wonen in Spanje / Costa Blanca"
+    ],
+    "testimonials": 0,
+    "stats": 1,
+    "areas": [
+      "Hoensbroek",
+      "Brunssum",
+      "Heerlen",
+      "Parkstad Limburg",
+      "Landgraaf",
+      "Meerlo",
+      "Walem"
+    ]
+  },
+  "deployment": {
+    "github": "https://github.com/jacobabn/ter-tanje-vastgoed-juridisch-advies",
+    "domain": "https://ter-tanje-vastgoed-juridisch-advies.abn.company",
+    "builtBy": "A Brand New Company (ABN)",
+    "builtAt": "2026-03-25T02:40:21.384Z"
+  }
+}
