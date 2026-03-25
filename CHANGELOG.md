@@ -1,4 +1,15 @@
 
+## [2026-03-25T02:57:09.629Z] Deploy Failed
+- Fixed: Deploy failed: Loading scopes…
+Searching for existing projects…
+Local settings detected in vercel.json:
+- Build Command: npm run build
+- Framework: nextjs
+- Install Command: npm install
+- Output Directory: .next
+Mer
+
+
 ## [2026-03-25T02:50:49.304Z] Validation Fixes
 - Fixed: app/layout.tsx: removed React hooks import
 
